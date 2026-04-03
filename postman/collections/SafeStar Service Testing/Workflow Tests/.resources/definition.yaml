@@ -1,6 +1,6 @@
 $kind: collection
 auth:
-  - id: 83f737bf-a5ff-4d53-bcae-cf42b1bab47b
+  - id: b002e84f-a40e-4203-91bd-b69bccc6230a
     type: bearer
     name: bearer auth
     credentials:

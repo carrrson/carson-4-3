@@ -1,11 +1,4 @@
 $kind: collection
-summary: 'The SafeStar Service API is a Platform Engineering microservice at
-  PostVehicle Enterprises that tracks driver and vehicle safety metrics. It
-  manages safety profiles, runs asynchronous safety scans on driver-vehicle
-  pairings, and generates diagnostic reports. Once checks are complete, it
-  delivers personalized Driver Messages with tailored feedback to help drivers
-  improve their safety performance.'
-name: SafeStar Service API
 description: >-
   ## Overview
 
@@ -166,7 +159,7 @@ description: >-
 variables:
   baseUrl: "{{baseUrl}}"
 auth:
-  - id: 93b5f4f4-a1eb-428e-9079-d9a258cb1192
+  - id: 3e8ff796-e7ce-4daf-a5c5-30bf807270d5
     type: apikey
     name: apikey auth
     credentials:
